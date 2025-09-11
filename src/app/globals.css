@@ -1,0 +1,37 @@
+@import "tailwindcss";
+
+:root {
+  font-family: var(--font-play), sans-serif;
+  color: #4b5563;
+}
+
+* {
+  scroll-behavior: smooth;
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  background: #f8f4f0;
+  background: linear-gradient(135deg, #f8f4f0 45%, rgb(248, 230, 188) 100%);
+  background-attachment: fixed;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+@theme {
+  --color-primary: #ffc107;
+  --color-secondary: #f8f7f1;
+  --color-tertiary: #202020;
+}
+
+.scrollbar-none::-webkit-scrollbar {
+  display: none;
+}
+
+.scrollbar-none {
+  -ms-overflow-style: none;
+  /* IE and Edge */
+  scrollbar-width: none;
+  /* Firefox */
+}
